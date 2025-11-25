@@ -18,8 +18,8 @@ output += this.data[i] + " ";
 }
 
 console.log(output);
-
 }
+
 is_empty() {
 return this.topIndex === -1;
 }
@@ -45,3 +45,17 @@ return value;
 }
 
 }
+
+//
+stack1 = new Stack();
+
+console.log(stack1.is_empty());
+//stack1.push(4);
+//stack1.push(2);
+//stack1.push(3);
+//stack1.push(5);
+//stack1.push(8);
+console.log("The current size is "+ stack1.size());
+console.log("The top element is: " + stack1.peek());
+console.log("top element is: " + stack1.pop() +" is popped, the new top is: " + stack1.peek());
+console.log("The new stack size is: " + stack1.size());
