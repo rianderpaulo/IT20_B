@@ -36,4 +36,33 @@ this.data[i] = this.data[i - 1];
 this.data[index] = element;
 this.length++;
 }
+
+delete(index) {
+
+//Correcting Statement || Must be false
+if(index < 0 || index >= this.length) {
+console.log("Invalid Index");
+return;
+}
+
+//Shifting Condition
+for (let i = index; i < this.length - 1; i++) {
+this.data[i] = this.data[i + 1];
+}
+
+//After Condition
+delete this.data[this.length - 1];
+this.length--;
+}
+
+update(index, element) {
+//Correcting Statement || Must be false
+if(index < 0 || index >= this.length) {
+console.log("Invalid Index");
+return;
+}
+
+//After Condition
+this.data[index] = element;
+}
 }
